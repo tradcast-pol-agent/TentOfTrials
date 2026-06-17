@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+"""Build and validate the Tent of Trials monorepo.
+
+This module coordinates backend, frontend, and market builds while collecting
+diagnostic artifacts for reproducible build reports.
+"""
 
 import argparse
 import datetime
